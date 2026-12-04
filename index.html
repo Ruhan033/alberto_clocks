@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Alberto Watch Company</title>
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap"
+    rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header class="top-header">
+
+    <div class="container">
+        <div class="row align-items-center">
+
+            <div class="col-md-8">
+                <h1 class="logo">ALBERTO WATCH COMPANY</h1>
+                <p>Luxury Watches | Repairs | Appraisals</p>
+            </div>
+
+            <div class="col-md-4 visitor">
+                <img src="https://cdn-icons-png.flaticon.com/512/833/833472.png"
+                width="30" alt="Watch icon">
+
+                <p>Visitors: <span id="visitorCount">0</span></p>
+            </div>
+
+        </div>
+    </div>
+
+</header>
+
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+
+    <div class="container">
+
+        <a class="navbar-brand" href="#home">ALBERTO</a>
+
+        <button class="navbar-toggler" type="button"
+        data-toggle="collapse" data-target="#navbarMenu">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMenu">
+
+            <ul class="navbar-nav ml-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="#home">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#products">Products</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#technology">Technology</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#gallery">Gallery</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#prices">Price List</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About Us</a>
+                </li>
+
+                <li class="nav-item">
+                      <a class="nav-link" href="#contact">Contact</a>
+               </li>
+
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</nav>
+
+<section class="hero" id="home">
+
+    <div class="container">
+
+        <h1>TIME, MADE PERSONAL</h1>
+
+        <p>Pieces chosen for the moments that matter most.</p>
+
+        <a href="#products" class="gold-btn">
+            EXPLORE COLLECTION
+        </a>
+
+    </div>
+
+</section>
+
+<section class="section" id="products">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            OUR <span>COLLECTION</span>
+        </h2>
+
+        <p class="text-center">
+            Find a watch that feels like you.
+        </p>
+
+        <!-- FILTER BUTTONS -->
+
+        <div class="text-center mb-4">
+
+            <button class="category-btn active"
+            onclick="filterProducts('All', this)">
+                All Watches
+            </button>
+
+            <button class="category-btn"
+            onclick="filterProducts('Luxury', this)">
+                Luxury
+            </button>
+
+            <button class="category-btn"
+            onclick="filterProducts('Vintage', this)">
+                Vintage
+            </button>
+
+            <button class="category-btn"
+            onclick="filterProducts('Smart', this)">
+                Smart Watches
+            </button>
+
+            <button class="category-btn"
+            onclick="filterProducts('Classic', this)">
+                Classic
+            </button>
+
+        </div>
+
+
+        <div class="row justify-content-center">
+
+            <div class="col-lg-3 col-md-6 product"
+            data-category="Luxury">
+
+                <div class="product-card">
+
+                    <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=600"
+                    alt="Rolex Watch">
+
+                    <div class="p-3">
+
+                        <h5>Rolex Classic</h5>
+
+                        <p>Luxury Collection</p>
+
+                        <h4 class="price">$4500</h4>
+
+                        <button class="view-btn"
+                        onclick="showDetails('Rolex Classic','Luxury','Automatic movement','$4500')">
+                            View Details
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-3 col-md-6 product"
+            data-category="Vintage">
+
+                <div class="product-card">
+
+                    <img src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=600"
+                    alt="Vintage Watch">
+
+                    <div class="p-3">
+
+                        <h5>Vintage Gold</h5>
+
+                        <p>Vintage Collection</p>
+
+                        <h4 class="price">$850</h4>
+
+                        <button class="view-btn"
+                        onclick="showDetails('Vintage Gold','Vintage','Classic gold design','$850')">
+                            View Details
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-3 col-md-6 product"
+            data-category="Smart">
+
+                <div class="product-card">
+
+                    <img src="https://images.unsplash.com/photo-1544117519-31a4b719223d?w=600"
+                    alt="Smart Watch">
+
+                    <div class="p-3">
+
+                        <h5>Smart Pro</h5>
+
+                        <p>Smart Collection</p>
+
+                        <h4 class="price">$250</h4>
+
+                        <button class="view-btn"
+                        onclick="showDetails('Smart Pro','Smart Watch','Fitness and Bluetooth features','$250')">
+                            View Details
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-3 col-md-6 product"
+            data-category="Classic">
+
+                <div class="product-card">
+
+                    <img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=600"
+                    alt="Citizen Watch">
+
+                    <div class="p-3">
+
+                        <h5>Citizen Eco-Drive</h5>
+
+                        <p>Classic Collection</p>
+
+                        <h4 class="price">$400</h4>
+
+                        <button class="view-btn"
+                        onclick="showDetails('Citizen Eco-Drive','Classic','Solar powered technology','$400')">
+                            View Details
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-3 col-md-6 product"
+            data-category="Luxury">
+
+                <div class="product-card">
+
+                    <img src="https://images.unsplash.com/photo-1614164185128-e4ec99c436d7?w=600"
+                    alt="Michael Kors Watch">
+
+                    <div class="p-3">
+
+                        <h5>Michael Kors</h5>
+
+                        <p>Luxury Collection</p>
+
+                        <h4 class="price">$300</h4>
+
+                        <button class="view-btn"
+                        onclick="showDetails('Michael Kors','Luxury','Premium fashion watch','$300')">
+                            View Details
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-3 col-md-6 product"
+            data-category="Classic">
+
+                <div class="product-card">
+
+                    <img src="https://images.unsplash.com/photo-1539874754764-5a96559165b0?w=600"
+                    alt="Bulova Watch">
+
+                    <div class="p-3">
+
+                        <h5>Bulova Classic</h5>
+
+                        <p>Classic Collection</p>
+
+                        <h4 class="price">$350</h4>
+
+                        <button class="view-btn"
+                        onclick="showDetails('Bulova Classic','Classic','Precision movement','$350')">
+                            View Details
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="section technology" id="technology">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            WATCH <span>TECHNOLOGY</span>
+        </h2>
+
+        <div class="row">
+
+            <div class="col-md-4 mb-3">
+
+                <div class="technology-box">
+
+                    <h4>Automatic Movement</h4>
+
+                    <p>
+                        Automatic watches use mechanical energy
+                        and wrist movement to operate.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-4 mb-3">
+
+                <div class="technology-box">
+
+                    <h4>Eco-Drive Technology</h4>
+
+                    <p>
+                        Eco-Drive watches use light energy
+                        to power their movements.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-4 mb-3">
+
+                <div class="technology-box">
+
+                    <h4>Smart Technology</h4>
+
+                    <p>
+                        Smart watches provide notifications,
+                        fitness tracking and modern features.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="section" id="prices">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            WATCH <span>PRICE LIST</span>
+        </h2>
+
+        <div class="table-responsive">
+
+            <table class="table table-bordered table-hover bg-white">
+
+                <thead class="thead-dark">
+
+                    <tr>
+                        <th>Watch Name</th>
+                        <th>Category</th>
+                        <th>Price</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Rolex Classic</td>
+                        <td>Luxury</td>
+                        <td>$4500</td>
+                    </tr>
+
+                    <tr>
+                        <td>Vintage Gold</td>
+                        <td>Vintage</td>
+                        <td>$850</td>
+                    </tr>
+
+                    <tr>
+                        <td>Smart Pro</td>
+                        <td>Smart</td>
+                        <td>$250</td>
+                    </tr>
+
+                    <tr>
+                        <td>Citizen Eco-Drive</td>
+                        <td>Classic</td>
+                        <td>$400</td>
+                    </tr>
+
+                    <tr>
+                        <td>Michael Kors</td>
+                        <td>Luxury</td>
+                        <td>$300</td>
+                    </tr>
+
+                    <tr>
+                        <td>Bulova Classic</td>
+                        <td>Classic</td>
+                        <td>$350</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <p class="text-muted">
+            Note: Prices are sample prices for demonstration.
+        </p>
+
+    </div>
+
+</section>
+
+<section class="section gallery-section" id="gallery">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            OUR <span>GALLERY</span>
+        </h2>
+
+        <div class="row">
+
+            <div class="col-md-4">
+                <img class="gallery-img"
+                src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=600"
+                alt="Watch gallery">
+            </div>
+
+            <div class="col-md-4">
+                <img class="gallery-img"
+                src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=600"
+                alt="Watch gallery">
+            </div>
+
+            <div class="col-md-4">
+                <img class="gallery-img"
+                src="https://images.unsplash.com/photo-1544117519-31a4b719223d?w=600"
+                alt="Watch gallery">
+            </div>
+
+            <div class="col-md-4">
+                <img class="gallery-img"
+                src="https://images.unsplash.com/photo-1614164185128-e4ec99c436d7?w=600"
+                alt="Watch gallery">
+            </div>
+
+            <div class="col-md-4">
+                <img class="gallery-img"
+                src="https://images.unsplash.com/photo-1539874754764-5a96559165b0?w=600"
+                alt="Watch gallery">
+            </div>
+
+            <div class="col-md-4">
+                <img class="gallery-img"
+                src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=600"
+                alt="Watch gallery">
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="section about" id="about">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            ABOUT <span>ALBERTO</span>
+        </h2>
+
+        <div class="row align-items-center">
+
+            <div class="col-md-6 mb-3">
+
+                <img class="about-img"
+                src="https://images.unsplash.com/photo-1511370235399-1802cae1d32f?w=800"
+                alt="Watch collection">
+
+            </div>
+
+            <div class="col-md-6">
+
+                <h3>A warm welcome from Alberto</h3>
+
+                <p>
+                    Alberto Watch Company is a full-service watch
+                    repair, appraisal and retail boutique built around care.
+                </p>
+
+                <p>
+                    We curate a thoughtful selection of luxury
+                    timepieces and a customer experience that feels personal.
+                </p>
+
+                <p>
+                    From Rolex and Michael Kors to Citizen Eco-Drive,
+                    Bulova and more, we bring together pieces people genuinely love.
+                </p>
+
+                <p>
+                    Our goal is simple: quality craftsmanship,
+                    honest guidance and a little bit of elegance in everyday life.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<section class="section" id="contact">
+    <div class="container">
+        <h2 class="section-title">CONTACT <span>US</span></h2>
+        <div class="row">
+            <div class="col-md-4 mb-3">
+                <div class="technology-box">
+                    <h4>Email</h4>
+                    <p>info@albertowatch.com</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div class="technology-box">
+                    <h4>Phone</h4>
+                    <p>+92 300 2345678</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div class="technology-box">
+                    <h4>Address</h4>
+                    <p>Shop 1, Main Street, Karachi, Pakistan</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section text-center">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            SITE <span>MAP</span>
+        </h2>
+
+        <a href="#home">Home</a> |
+
+        <a href="#products">Products</a> |
+
+        <a href="#technology">Technology</a> |
+
+        <a href="#prices">Price List</a> |
+
+        <a href="#gallery">Gallery</a> |
+
+        <a href="#about">About Us</a>  |
+
+        <a href="#contact">Contact Us</a>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <h4>ALBERTO WATCH COMPANY</h4>
+
+    <p>Luxury Watches | Repairs | Appraisals</p>
+
+    <p>Copyright 2026 Alberto Watch Company. All Rights Reserved.</p>
+
+</footer>
+
+<div class="modal fade" id="productModal">
+
+    <div class="modal-dialog modal-dialog-centered">
+
+        <div class="modal-content">
+
+            <div class="modal-header modal-heading">
+
+                <h5 class="modal-title">Watch Details</h5>
+
+                <button type="button" class="close"
+                data-dismiss="modal">
+                    
+                </button>
+
+            </div>
+
+            <div class="modal-body">
+
+                <h4 id="watchName"></h4>
+
+                <p>
+                    Category: <span id="watchCategory"></span>
+                </p>
+
+                <p>
+                    Features: <span id="watchFeature"></span>
+                </p>
+
+                <h5 class="price">
+                    Price: <span id="watchPrice"></span>
+                </h5>
+
+            </div>
+
+            <div class="modal-footer">
+
+                <button class="btn btn-dark" data-dismiss="modal">
+                    Close
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="ticker">
+
+    <div class="ticker-text" id="tickerText">
+        Welcome to Alberto Watch Company!
+    </div>
+
+</div>
+
+<script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
